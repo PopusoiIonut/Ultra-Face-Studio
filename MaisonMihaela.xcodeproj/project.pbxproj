@@ -1,0 +1,479 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C913DA3C358193F502B7A3E /* AtelierDialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCAD250FF9C4FF2D8665A037 /* AtelierDialView.swift */; };
+		312406D6AF95B10ACDC0B403 /* AtelierWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 887D8EE2E93B08CA4A293D9D /* AtelierWatchApp.swift */; };
+		46A658DCECDA0B38DA4A54A8 /* WatchFaceContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A3105AF6AC9FA87B4A376D /* WatchFaceContentView.swift */; };
+		6511765613512A97F365E053 /* AtelierConnectivityBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99C915043DD654F959495C2C /* AtelierConnectivityBridge.swift */; };
+		74C5BB9B98BEFA93931A8121 /* AtelierCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00468B4658A2DF93CDABBA9 /* AtelierCompanionApp.swift */; };
+		7CDBC60EBEA09A5AF7FA2362 /* CompanionStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64009949D6844A82C16706DA /* CompanionStudioView.swift */; };
+		7ECFE31431CEE80EBAF8E4A5 /* HorologyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E0B7FEE3595387294AE7B8 /* HorologyEngine.swift */; };
+		891F37EB38CB9A8E50DFDEF5 /* AtelierWallpaperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D3B3609B6ACDEEF7B966A4 /* AtelierWallpaperView.swift */; };
+		9301F738546B62184CEB7E2B /* HorologyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E0B7FEE3595387294AE7B8 /* HorologyEngine.swift */; };
+		94DF2341A5C986DF8AC372AF /* MaisonMihaelaWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = B3309E55256ABFCC926F4019 /* MaisonMihaelaWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9FA8D44A1B23589A550D32D2 /* AtelierDialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCAD250FF9C4FF2D8665A037 /* AtelierDialView.swift */; };
+		B5A2223AA0DF926A19889EA9 /* AtelierWallpaperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D3B3609B6ACDEEF7B966A4 /* AtelierWallpaperView.swift */; };
+		E41721A30B33CCD41BAF90CC /* AtelierConnectivityBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99C915043DD654F959495C2C /* AtelierConnectivityBridge.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		970D8A3D2DB67545EF94CDAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0593DA6AF441915F155C8FE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 218A7E47C87B422924A7CE6C;
+			remoteInfo = MaisonMihaelaWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		179D0CCEEF59A67C11DB0293 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				94DF2341A5C986DF8AC372AF /* MaisonMihaelaWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		42A3105AF6AC9FA87B4A376D /* WatchFaceContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchFaceContentView.swift; sourceTree = "<group>"; };
+		61E0B7FEE3595387294AE7B8 /* HorologyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorologyEngine.swift; sourceTree = "<group>"; };
+		64009949D6844A82C16706DA /* CompanionStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionStudioView.swift; sourceTree = "<group>"; };
+		6700468A06FF76F28D8F6CEA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		75D3B3609B6ACDEEF7B966A4 /* AtelierWallpaperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierWallpaperView.swift; sourceTree = "<group>"; };
+		79C64090924F7BB5E47AFD2F /* MaisonMihaela.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MaisonMihaela.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		887D8EE2E93B08CA4A293D9D /* AtelierWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierWatchApp.swift; sourceTree = "<group>"; };
+		99C915043DD654F959495C2C /* AtelierConnectivityBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierConnectivityBridge.swift; sourceTree = "<group>"; };
+		B00468B4658A2DF93CDABBA9 /* AtelierCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierCompanionApp.swift; sourceTree = "<group>"; };
+		B3309E55256ABFCC926F4019 /* MaisonMihaelaWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MaisonMihaelaWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCAD250FF9C4FF2D8665A037 /* AtelierDialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierDialView.swift; sourceTree = "<group>"; };
+		DF9F0A6D50535F0BA805147C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		28066793BC29BB91D1A707DE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F20FF244BCB96B56F2473239 /* iOS */,
+				D30B65CA9F85D480CDCA6A1E /* Shared */,
+				68076A355DF24ABE139CFDA0 /* Watch */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4A1E5AC8724E41A2E00E5AFC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				79C64090924F7BB5E47AFD2F /* MaisonMihaela.app */,
+				B3309E55256ABFCC926F4019 /* MaisonMihaelaWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		68076A355DF24ABE139CFDA0 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				887D8EE2E93B08CA4A293D9D /* AtelierWatchApp.swift */,
+				DF9F0A6D50535F0BA805147C /* Info.plist */,
+				42A3105AF6AC9FA87B4A376D /* WatchFaceContentView.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		84AC4FB637CD148AD23273B8 = {
+			isa = PBXGroup;
+			children = (
+				28066793BC29BB91D1A707DE /* Sources */,
+				4A1E5AC8724E41A2E00E5AFC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D30B65CA9F85D480CDCA6A1E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				99C915043DD654F959495C2C /* AtelierConnectivityBridge.swift */,
+				DCAD250FF9C4FF2D8665A037 /* AtelierDialView.swift */,
+				75D3B3609B6ACDEEF7B966A4 /* AtelierWallpaperView.swift */,
+				61E0B7FEE3595387294AE7B8 /* HorologyEngine.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F20FF244BCB96B56F2473239 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				B00468B4658A2DF93CDABBA9 /* AtelierCompanionApp.swift */,
+				64009949D6844A82C16706DA /* CompanionStudioView.swift */,
+				6700468A06FF76F28D8F6CEA /* Info.plist */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		218A7E47C87B422924A7CE6C /* MaisonMihaelaWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A16978806D6B789B160C8CA /* Build configuration list for PBXNativeTarget "MaisonMihaelaWatch" */;
+			buildPhases = (
+				B79C13677C507B67B11D944C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MaisonMihaelaWatch;
+			packageProductDependencies = (
+			);
+			productName = MaisonMihaelaWatch;
+			productReference = B3309E55256ABFCC926F4019 /* MaisonMihaelaWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A11C935CDA0DDD93C734C01E /* MaisonMihaela */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E9F610214D3E7CCE5DDC4F0 /* Build configuration list for PBXNativeTarget "MaisonMihaela" */;
+			buildPhases = (
+				BB32E52C3E3C9789C9565840 /* Sources */,
+				179D0CCEEF59A67C11DB0293 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				59E6A1DB86DD37F8424ED101 /* PBXTargetDependency */,
+			);
+			name = MaisonMihaela;
+			packageProductDependencies = (
+			);
+			productName = MaisonMihaela;
+			productReference = 79C64090924F7BB5E47AFD2F /* MaisonMihaela.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0593DA6AF441915F155C8FE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					218A7E47C87B422924A7CE6C = {
+						DevelopmentTeam = M9NL4PJ9AL;
+						ProvisioningStyle = Automatic;
+					};
+					A11C935CDA0DDD93C734C01E = {
+						DevelopmentTeam = M9NL4PJ9AL;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C771EBAAE9423F2442870F9C /* Build configuration list for PBXProject "MaisonMihaela" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 84AC4FB637CD148AD23273B8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4A1E5AC8724E41A2E00E5AFC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A11C935CDA0DDD93C734C01E /* MaisonMihaela */,
+				218A7E47C87B422924A7CE6C /* MaisonMihaelaWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B79C13677C507B67B11D944C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E41721A30B33CCD41BAF90CC /* AtelierConnectivityBridge.swift in Sources */,
+				0C913DA3C358193F502B7A3E /* AtelierDialView.swift in Sources */,
+				891F37EB38CB9A8E50DFDEF5 /* AtelierWallpaperView.swift in Sources */,
+				312406D6AF95B10ACDC0B403 /* AtelierWatchApp.swift in Sources */,
+				9301F738546B62184CEB7E2B /* HorologyEngine.swift in Sources */,
+				46A658DCECDA0B38DA4A54A8 /* WatchFaceContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB32E52C3E3C9789C9565840 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74C5BB9B98BEFA93931A8121 /* AtelierCompanionApp.swift in Sources */,
+				6511765613512A97F365E053 /* AtelierConnectivityBridge.swift in Sources */,
+				9FA8D44A1B23589A550D32D2 /* AtelierDialView.swift in Sources */,
+				B5A2223AA0DF926A19889EA9 /* AtelierWallpaperView.swift in Sources */,
+				7CDBC60EBEA09A5AF7FA2362 /* CompanionStudioView.swift in Sources */,
+				7ECFE31431CEE80EBAF8E4A5 /* HorologyEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		59E6A1DB86DD37F8424ED101 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 218A7E47C87B422924A7CE6C /* MaisonMihaelaWatch */;
+			targetProxy = 970D8A3D2DB67545EF94CDAD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5635D9451960A3D20F0DB1BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		5BF0DEAF0C78E371E09A469E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9NL4PJ9AL;
+				INFOPLIST_FILE = Sources/Watch/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.co.bitforgelabs.ateliermihaela.watchkitapp;
+				PRODUCT_NAME = "Atelier Mihaela";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		938572A3FBDB71CB208C4BDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9NL4PJ9AL;
+				INFOPLIST_FILE = Sources/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.co.bitforgelabs.ateliermihaela;
+				PRODUCT_NAME = "Atelier Mihaela";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		989EF4F57A03AFBF985E5AAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9NL4PJ9AL;
+				INFOPLIST_FILE = Sources/Watch/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.co.bitforgelabs.ateliermihaela.watchkitapp;
+				PRODUCT_NAME = "Atelier Mihaela";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		B669065114B4C3DFF5A4626D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		EEF466FBF28C617FAA4CAB62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9NL4PJ9AL;
+				INFOPLIST_FILE = Sources/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uk.co.bitforgelabs.ateliermihaela;
+				PRODUCT_NAME = "Atelier Mihaela";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A16978806D6B789B160C8CA /* Build configuration list for PBXNativeTarget "MaisonMihaelaWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BF0DEAF0C78E371E09A469E /* Debug */,
+				989EF4F57A03AFBF985E5AAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E9F610214D3E7CCE5DDC4F0 /* Build configuration list for PBXNativeTarget "MaisonMihaela" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEF466FBF28C617FAA4CAB62 /* Debug */,
+				938572A3FBDB71CB208C4BDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C771EBAAE9423F2442870F9C /* Build configuration list for PBXProject "MaisonMihaela" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B669065114B4C3DFF5A4626D /* Debug */,
+				5635D9451960A3D20F0DB1BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0593DA6AF441915F155C8FE9 /* Project object */;
+}
